@@ -4,20 +4,24 @@
 
 ## English
 
-Staff retype orders from email and chase figures across spreadsheets. This free, open source Claude skill runs a business process analysis with AI on one task like that. It shows where the work gets stuck and what to fix first.
+Staff retype orders from email and chase figures across spreadsheets. This free, open source Claude skill runs a business process analysis with AI on one task like that. It shows where the work gets stuck, what it costs a year, and what fixing it could save.
 
 ### How the business process analysis works
 
-1. It interviews you about one real example, one or two questions at a time.
+1. It interviews you about one real example, including how many come in a week, how long each takes and what an hour or a mistake costs.
 2. AI agents research your software, competitors, public reviews, and sector rules.
-3. A separate agent attacks the ideas to drop weak suggestions.
-4. You get the review with three to five ranked ideas, the effort, a first step, and what stays with people.
+3. A separate agent tries to knock down every idea, so weak ones drop out.
+4. You get the review with three to five ranked ideas, their potential a year in hours, percent and money, a first step, and what stays with people.
 
 ### What you get back
 
-The result is a concise operations review based on your figures and public information. In a test with a made-up bakery that takes café orders by phone message, the skill wrote:
+The result is a concise operations review based on your figures and public information. In a test, the skill reviewed a made-up installation company that retypes paper job sheets into AFAS. These are its figures, and the gain is potential:
 
-> Orders are copied by hand from voice note to paper to Excel, and the café never sees what was taken down, so mistakes can reach the van. First, send each café its order back the same evening. You don't need AI for that.
+| Review item | Finding |
+|---|---|
+| Retyping and calling back now | About 1,700 hours and €65,000 a year |
+| Potential gain | €42,000 to €52,000 a year in office time, if nearly all technicians use a digital job sheet |
+| Waiting to be invoiced | About €130,000 of finished work at any time |
 
 ### When to use it to improve operations
 
@@ -67,7 +71,7 @@ Yes, the skill is free and open source under the MIT license. You need a Claude 
 No. You describe the work in plain words; the skill guides the review.
 
 **Does it only recommend AI?**
-No. The answer can be a setting in software you already use, a simpler template or a confirmation sent to the customer.
+No. Often the fix is not AI at all. It can be a setting in software you already use, a simpler template or a confirmation sent to the customer.
 
 ### About Duman Consulting
 
@@ -75,20 +79,24 @@ No. The answer can be a setting in software you already use, a simpler template 
 
 ## Nederlands
 
-Medewerkers typen orders uit de mail over en zoeken cijfers bij elkaar in spreadsheets. Deze gratis, open source Claude-skill doet een procesanalyse met AI op zo'n taak. U ziet waar het werk vastloopt en wat u als eerste aanpakt.
+Medewerkers typen orders uit de mail over en zoeken cijfers bij elkaar in spreadsheets. Deze gratis, open source Claude-skill doet een procesanalyse met AI op zo'n taak. U ziet waar het werk vastloopt, wat het per jaar kost en wat een oplossing kan besparen.
 
 ### Zo werkt de procesanalyse met AI
 
-1. De skill interviewt u over één praktijkvoorbeeld, met één of twee vragen tegelijk.
+1. De skill interviewt u over één praktijkvoorbeeld: hoeveel per week, hoe lang elk geval duurt en wat een uur of een fout kost.
 2. AI-agents onderzoeken uw software, concurrenten, reviews en sectorregels.
 3. Een aparte agent probeert elk idee onderuit te halen, zodat zwakke ideeën afvallen.
-4. U krijgt de review met drie tot vijf ideeën op volgorde, de benodigde inspanning, een eerste stap en wat bij uw mensen blijft.
+4. U krijgt de review met drie tot vijf ideeën op volgorde, het potentieel in uren, procenten en geld, een eerste stap en wat bij uw mensen blijft.
 
 ### Wat u terugkrijgt
 
-De review gebruikt uw eigen cijfers en openbare gegevens. In een test met een fictieve bakkerij die bestellingen van cafés via voicemailberichten aanneemt, schreef de skill:
+De review gebruikt uw eigen cijfers en openbare gegevens. In een test beoordeelde de skill een fictief installatiebedrijf dat papieren werkbonnen overtypt in AFAS. Dit zijn de uitkomsten; de opbrengst is potentieel:
 
-> Orders worden met de hand overgenomen van spraakbericht naar papier en Excel. Het café ziet nooit wat er genoteerd is, waardoor fouten tot in de bestelbus kunnen belanden. Stuur elk café eerst dezelfde avond de eigen orderbevestiging terug. Daar heeft u geen AI voor nodig.
+| Onderdeel | Uitkomst |
+|---|---|
+| Overtypen en nabellen nu | Circa 1.700 uur en € 65.000 per jaar |
+| Mogelijke opbrengst | € 42.000 tot € 52.000 per jaar aan kantoortijd, als bijna alle monteurs met een digitale werkbon werken |
+| Wachtend op facturatie | Op elk moment circa € 130.000 aan uitgevoerd werk |
 
 ### Wanneer u bedrijfsprocessen wilt verbeteren
 
@@ -102,7 +110,7 @@ De review gebruikt uw eigen cijfers en openbare gegevens. In een test met een fi
 ### Installatie
 
 1. Download [ops-review.zip](https://github.com/Duman-Consulting/duman-skills/releases/latest/download/ops-review.zip).
-2. Ga in Claude naar 'Settings'.
+2. Ga in de Claude-app (web of desktop) naar 'Settings'.
 3. Schakel onder 'Capabilities' de optie 'Code execution and file creation' in. Controleer of web search in de chat aanstaat.
 4. Klik op 'Plugins'.
 5. Klik op 'Add'.
@@ -122,7 +130,7 @@ Typ daarna `/duman:ops-review`.
 
 Beschrijf een concreet knelpunt:
 
-* "Wij zijn elke ochtend uren kwijt aan het overtypen van orders uit mail naar Exact Online."
+* "Wij zijn elke ochtend uren kwijt aan het overtypen van orders uit de mail naar Exact Online."
 * "Onze maandafsluiting duurt vier dagen doordat bankafschriften niet aansluiten op het grootboek."
 
 ### Wat er met uw gegevens gebeurt
@@ -138,7 +146,7 @@ Ja, de skill is gratis en open source onder de MIT-licentie. U heeft wel een Cla
 Nee. U beschrijft het werk in gewone woorden; de skill leidt de analyse.
 
 **Beveelt de skill alleen AI aan?**
-Nee. Het antwoord kan een instelling zijn in software die u al gebruikt, een eenvoudiger sjabloon of een bevestiging aan de klant.
+Nee. Vaak is AI niet het antwoord. Het kan een instelling zijn in software die u al gebruikt, een eenvoudiger sjabloon of een bevestiging aan de klant.
 
 ### Over Duman Consulting
 
