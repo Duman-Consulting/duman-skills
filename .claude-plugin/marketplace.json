@@ -1,0 +1,14 @@
+{
+  "name": "duman-skills",
+  "owner": { "name": "Duman Consulting", "email": "hello@duman.cc" },
+  "description": "Free Claude skills for people who run operations, by Duman Consulting.",
+  "plugins": [
+    {
+      "name": "duman",
+      "source": "./",
+      "description": "Reviews how a company's daily work runs and says what to improve first.",
+      "homepage": "https://duman.cc",
+      "license": "MIT"
+    }
+  ]
+}
