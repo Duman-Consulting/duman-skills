@@ -23,6 +23,8 @@ The result is a concise operations review based on your figures and public infor
 | Potential gain | €42,000 to €52,000 a year in office time, if nearly all technicians use a digital job sheet |
 | Waiting to be invoiced | About €130,000 of finished work at any time |
 
+[Read the guide to business process analysis with AI](https://duman.cc/workflows/business-process-analysis-with-ai/).
+
 ### When to use it to improve operations
 
 * Quotes that take days because prices sit in several spreadsheets.
@@ -97,6 +99,8 @@ De review gebruikt uw eigen cijfers en openbare gegevens. In een test beoordeeld
 | Overtypen en nabellen nu | Circa 1.700 uur en € 65.000 per jaar |
 | Mogelijke opbrengst | € 42.000 tot € 52.000 per jaar aan kantoortijd, als bijna alle monteurs met een digitale werkbon werken |
 | Wachtend op facturatie | Op elk moment circa € 130.000 aan uitgevoerd werk |
+
+[Lees de uitleg over procesanalyse met AI](https://duman.cc/nl/workflows/procesanalyse-met-ai/).
 
 ### Wanneer u bedrijfsprocessen wilt verbeteren
 
